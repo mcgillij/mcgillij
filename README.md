@@ -9,6 +9,7 @@ After 20 years of Debian it's time to try some of the new things around I guess.
 - 📫 How to reach me: here on github or <a rel="me" href="https://fosstodon.org/@mcgillij">Mastodon</a>
 - ⚡ Fun fact: ~~Debian~~ Arch is still my favorite distro.
 
-![mcgillij's github stats](https://github-readme-stats.vercel.app/api?username=mcgillij&count_private=true&show_icons=true&theme=radical&include_all_commits=true&hide_title=true&hide_border=true)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mcgillij&theme=radical&hide_title=true&hide_border=true)](https://github.com/mcgillij)
-![Metrics](/github-metrics.svg)
+
+[![Stats](https://github-stats-extended.vercel.app/api?username=mcgillij&rank_icon=github&hide_title=true&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dracula)](https://github-stats-extended.vercel.app/api?username=mcgillij&rank_icon=github&hide_title=true&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dracula)
+
+[![Langs](https://github-stats-extended.vercel.app/api/top-langs?username=mcgillij&layout=donut-vertical&hide_title=true&langs_count=20&theme=dracula)](https://github-stats-extended.vercel.app/api/top-langs?username=mcgillij&layout=donut-vertical&hide_title=true&langs_count=20&theme=dracula)
